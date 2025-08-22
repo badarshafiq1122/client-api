@@ -1,0 +1,20 @@
+# Python virtual environment
+venv/
+
+# Bytecode cache
+__pycache__/
+*.py[cod]
+
+# VS Code settings
+.vscode/
+
+# Other compiled files
+*.pyo
+*.pyd
+
+# Pytest
+*.pytest_cache/
+.coverage
+
+# Mypy
+.mypy_cache/
